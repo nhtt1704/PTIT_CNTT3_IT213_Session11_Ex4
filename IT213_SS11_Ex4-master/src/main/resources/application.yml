@@ -1,0 +1,13 @@
+spring:
+  application:
+    name: Ex4
+  cache:
+    type: caffeine
+    caffeine:
+      spec: maximumSize=100,expireAfterWrite=60s
+
+langfuse:
+  host: http://localhost:3000
+  public-key: pk-lf-xxxxxxxxxxxxxxxxxxxx
+  secret-key: sk-lf-xxxxxxxxxxxxxxxxxxxx
+  enabled: true
